@@ -1,0 +1,592 @@
+{
+  "version": "0.4",
+  "title": "Karukaj-Elementor-Pro",
+  "type": "page",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "c4361bd",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "css_classes": "kj-hero",
+        "_title": "Hero",
+        "content_width": "full",
+        "flex_direction": "column",
+        "_element_id": "home"
+      },
+      "elements": [
+        {
+          "id": "4dd0018",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "css_classes": "kj-frame",
+            "_title": "Frame",
+            "content_width": "full",
+            "flex_direction": "column"
+          },
+          "elements": [
+            {
+              "id": "046feb6",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "css_classes": "kj-header",
+                "_title": "Header",
+                "content_width": "full",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "4c22871",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-logo",
+                    "_title": "Logo",
+                    "image": {
+                      "url": "https://swarnodigital-webdev.github.io/karukaj-interior/assets/logo.webp",
+                      "id": "",
+                      "alt": "Karukaj — Best in Quality"
+                    },
+                    "image_size": "full",
+                    "link_to": "custom",
+                    "link": {
+                      "url": "#home"
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "image"
+                },
+                {
+                  "id": "3ac2f4b",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-toggle",
+                    "_title": "Toggle",
+                    "text": "☰",
+                    "link": {
+                      "url": "#kj-menu",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "button"
+                },
+                {
+                  "id": "39ccaec",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "kj-menu",
+                    "_title": "Menu",
+                    "content_width": "full",
+                    "flex_direction": "column"
+                  },
+                  "elements": [
+                    {
+                      "id": "e9f1116",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-nav-home",
+                        "_title": "Nav Home",
+                        "text": "Home",
+                        "link": {
+                          "url": "#home",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "a127998",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-nav-services",
+                        "_title": "Nav Services",
+                        "text": "Our Services",
+                        "link": {
+                          "url": "#services",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "a4e82b2",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-nav-projects",
+                        "_title": "Nav Projects",
+                        "text": "Our Work",
+                        "link": {
+                          "url": "#projects",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "365afce",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-nav-about",
+                        "_title": "Nav About",
+                        "text": "About Us",
+                        "link": {
+                          "url": "#about",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "c41d252",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-nav-process",
+                        "_title": "Nav Process",
+                        "text": "How It Works",
+                        "link": {
+                          "url": "#process",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "8879ab6",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-nav-contact",
+                        "_title": "Nav Contact",
+                        "text": "Contact",
+                        "link": {
+                          "url": "#contact",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "f4bf172",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-nav-phone",
+                        "_title": "Nav Phone",
+                        "text": "+91 98740 70407",
+                        "link": {
+                          "url": "tel:+919874070407",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ]
+                },
+                {
+                  "id": "bcb0c1b",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-phone",
+                    "_title": "Phone",
+                    "text": "+91 98740 70407",
+                    "link": {
+                      "url": "tel:+919874070407",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "button"
+                },
+                {
+                  "id": "1d942b2",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "kj-corner",
+                    "_title": "Corner",
+                    "content_width": "full",
+                    "flex_direction": "column"
+                  },
+                  "elements": [
+                    {
+                      "id": "02ccca4",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-quote-btn",
+                        "_title": "Quote Btn",
+                        "text": "Get a Free Quote",
+                        "link": {
+                          "url": "#quote",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "9c6a70d",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "css_classes": "kj-room",
+                "_title": "Room",
+                "content_width": "full",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "664ceef",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-slide kj-slide-0",
+                    "_title": "Slide Kj Slide 0",
+                    "image": {
+                      "url": "https://swarnodigital-webdev.github.io/karukaj-interior/assets/Full-Home-Interior.webp",
+                      "id": "",
+                      "alt": "Full home interiors"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "widgetType": "image"
+                },
+                {
+                  "id": "5139b22",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-slide kj-slide-1",
+                    "_title": "Slide Kj Slide 1",
+                    "image": {
+                      "url": "https://swarnodigital-webdev.github.io/karukaj-interior/assets/Luxury.webp",
+                      "id": "",
+                      "alt": "Luxury interiors"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "widgetType": "image"
+                },
+                {
+                  "id": "74ada89",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-slide kj-slide-2",
+                    "_title": "Slide Kj Slide 2",
+                    "image": {
+                      "url": "https://swarnodigital-webdev.github.io/karukaj-interior/assets/Furniture-Designs.webp",
+                      "id": "",
+                      "alt": "Furniture design"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "widgetType": "image"
+                },
+                {
+                  "id": "7049952",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-slide kj-slide-3",
+                    "_title": "Slide Kj Slide 3",
+                    "image": {
+                      "url": "https://swarnodigital-webdev.github.io/karukaj-interior/assets/Office-1.webp",
+                      "id": "",
+                      "alt": "Office interiors"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "widgetType": "image"
+                },
+                {
+                  "id": "d103758",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-slide kj-slide-4",
+                    "_title": "Slide Kj Slide 4",
+                    "image": {
+                      "url": "https://swarnodigital-webdev.github.io/karukaj-interior/assets/Garden-1.webp",
+                      "id": "",
+                      "alt": "Garden interiors"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "widgetType": "image"
+                },
+                {
+                  "id": "3401ce2",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "kj-panel",
+                    "_title": "Panel",
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "_element_id": "quote"
+                  },
+                  "elements": [
+                    {
+                      "id": "3a27a94",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-form-title",
+                        "_title": "Form Title",
+                        "title": "Let’s create your dream space.",
+                        "header_size": "h2"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "97bf24a",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-form-copy",
+                        "_title": "Form Copy",
+                        "title": "Share a few details to get started with a free design consultation.",
+                        "header_size": "p"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "78ecade",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-form",
+                        "_title": "Form",
+                        "form_name": "Karukaj consultation",
+                        "form_fields": [
+                          {
+                            "_id": "b068931",
+                            "custom_id": "name",
+                            "field_type": "text",
+                            "field_label": "Your name",
+                            "placeholder": "Enter your name",
+                            "required": "yes",
+                            "width": "100"
+                          },
+                          {
+                            "_id": "f7a42fe",
+                            "custom_id": "phone",
+                            "field_type": "tel",
+                            "field_label": "Mobile number",
+                            "placeholder": "Enter phone number",
+                            "required": "yes",
+                            "width": "100"
+                          },
+                          {
+                            "_id": "7680eda",
+                            "custom_id": "interest",
+                            "field_type": "select",
+                            "field_label": "What are you looking for?",
+                            "placeholder": "Select your requirement",
+                            "required": "yes",
+                            "width": "100",
+                            "field_options": "Select your requirement|\nFull home interiors\nLuxury interiors\nFurniture design\nOffice interiors\nGarden interiors\nModular kitchen\nWardrobe & storage\nOther"
+                          },
+                          {
+                            "_id": "d05257d",
+                            "field_type": "checkbox",
+                            "custom_id": "updates",
+                            "field_label": "",
+                            "field_options": "I would like to receive updates on WhatsApp.",
+                            "required": "",
+                            "width": "100"
+                          }
+                        ],
+                        "show_labels": "yes",
+                        "mark_required": "",
+                        "button_text": "Get my free consultation",
+                        "submit_actions": [
+                          "email"
+                        ],
+                        "email_to": "[admin_email]",
+                        "email_subject": "Karukaj consultation enquiry",
+                        "email_content": "[all-fields]"
+                      },
+                      "elements": [],
+                      "widgetType": "form"
+                    },
+                    {
+                      "id": "89d0ade",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-privacy",
+                        "_title": "Privacy",
+                        "title": "Your details will only be used to respond to your enquiry.",
+                        "header_size": "p"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    }
+                  ]
+                },
+                {
+                  "id": "fb082c5",
+                  "elType": "container",
+                  "isInner": false,
+                  "settings": {
+                    "css_classes": "kj-controls",
+                    "_title": "Controls",
+                    "content_width": "full",
+                    "flex_direction": "column"
+                  },
+                  "elements": [
+                    {
+                      "id": "59ef3b0",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-label",
+                        "_title": "Label",
+                        "title": "Full home interiors",
+                        "header_size": "div"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "169d16a",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-prev",
+                        "_title": "Prev",
+                        "text": "←",
+                        "link": {
+                          "url": "#previous",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "44879b7",
+                      "elType": "widget",
+                      "isInner": false,
+                      "settings": {
+                        "_css_classes": "kj-next",
+                        "_title": "Next",
+                        "text": "→",
+                        "link": {
+                          "url": "#next",
+                          "is_external": "",
+                          "nofollow": ""
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "ba5202a",
+              "elType": "container",
+              "isInner": false,
+              "settings": {
+                "css_classes": "kj-intro",
+                "_title": "Intro",
+                "content_width": "full",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "6a75593",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-headline",
+                    "_title": "Headline",
+                    "title": "Beautiful spaces.<em>Made for you.</em>",
+                    "header_size": "h1"
+                  },
+                  "elements": [],
+                  "widgetType": "heading"
+                },
+                {
+                  "id": "ab2ff74",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-description",
+                    "_title": "Description",
+                    "title": "Personalised interiors and bespoke furniture, thoughtfully designed around your space, style and budget.",
+                    "header_size": "p"
+                  },
+                  "elements": [],
+                  "widgetType": "heading"
+                },
+                {
+                  "id": "ab0092f",
+                  "elType": "widget",
+                  "isInner": false,
+                  "settings": {
+                    "_css_classes": "kj-work",
+                    "_title": "Work",
+                    "text": "Explore our work",
+                    "link": {
+                      "url": "#projects",
+                      "is_external": "",
+                      "nofollow": ""
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "button"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
