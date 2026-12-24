@@ -83,10 +83,6 @@ html{scroll-padding-top:24px}
 .intro h1:before{bottom:100%;left:0}.intro h1:after{left:100%;top:1.32em;transform:translateY(-100%)}
 .intro p{max-width:530px;margin-top:24px;font-size:clamp(15px,1.2vw,20px);color:#43483e}
 .work-link{margin-top:24px;background:var(--grad);color:#181e19}.work-link:hover{color:white}
-#consult{width:min(440px,92vw);max-height:92svh;overflow:auto;border-radius:12px}
-#consult .hero-form{display:block;max-width:none}
-#consult .round{border:0;font-size:25px}
-#consult h2{padding-right:24px}
 @media(max-width:1150px){.call{display:none}.corner{margin-left:auto}.nav{gap:8px}.nav nav a{padding:10px}.intro{gap:2vw}}
 @media(max-width:960px){
 .nav{padding:12px 0 0 12px}.corner{margin-top:-12px;padding:0 0 9px 9px}
@@ -106,6 +102,20 @@ html{scroll-padding-top:24px}
 }
 @media(max-width:360px){.corner .button span{display:none}.brand img{width:78px}.nav{gap:4px}}
 @media(min-width:961px) and (max-width:1150px){.nav nav a{padding:9px 7px}.nav nav{font-size:13px}}
+
+/* Keep the quote panel between the floating header and gallery controls. */
+.room{display:grid;align-items:center;justify-items:end;height:auto;min-height:clamp(480px,66svh,850px);padding:102px 32px 94px}
+.room>img{position:absolute;inset:0}
+.room .hero-form{z-index:1;position:relative;width:min(385px,100%);padding:21px 24px;background:#fffefa;scroll-margin-top:15px}
+.room .hero-form h2{font-size:26px;margin-bottom:6px;text-wrap:initial}
+.room .hero-form p{font-size:14px;line-height:1.4;margin-bottom:13px}
+.room .field{gap:3px;margin-bottom:8px}
+.room .field input,.room .field select{height:40px}
+.room .consent{margin:10px 0 13px}
+.room .button{min-height:44px;padding:11px 15px}
+.room .tiny{margin-top:8px!important}
+@media(max-width:960px){.room{padding:85px 19px 92px}.room .hero-form{width:min(345px,100%);padding:18px 20px}.room-controls{right:20px}}
+@media(max-width:700px){.room{padding:clamp(165px,44vw,230px) 14px calc(6.6vw + 102px)}.room .hero-form{justify-self:center;width:min(385px,100%);padding:17px}.room .hero-form h2{font-size:23px}.room .field input,.room .field select{font-size:16px}.room .button{gap:6px}.room-controls{right:15px}}
 </style>
 </head><body>
 <main id="home">
@@ -114,13 +124,7 @@ html{scroll-padding-top:24px}
 <header class="header"><div class="nav"><a href="#home" class="brand" aria-label="Karukaj Interior home"><img src="assets/logo.webp" alt="Karukaj — Best in Quality"></a><button class="mobile-toggle" aria-expanded="false" aria-label="Open menu">☰</button><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#services">Our Services</a><a href="#projects">Our Work</a><a href="#about">About Us</a><a href="#process">How It Works</a><a href="#contact">Contact</a><a class="menu-phone" href="tel:+919874070407">+91 98740 70407</a></nav><a class="call" href="tel:+919874070407">+91 98740 70407</a><div class="corner"><a class="button" href="#quote">Get a Free Quote <span>↗</span></a></div></div></header>
 
 <div class="room"><img id="room-image" src="assets/Full-Home-Interior.webp" alt="Full home interiors" fetchpriority="high">
-<div class="room-controls"><span id="room-name" aria-live="polite">Full home interiors</span><button aria-label="Previous interior">←</button><button aria-label="Next interior">→</button></div>
-</div>
-<div class="intro"><h1>Beautiful spaces.<em>Made for you.</em></h1>
-<p>Personalised interiors and bespoke furniture, thoughtfully designed around your space, style and budget.</p>
-<a href="#projects" class="work-link">Explore our work &nbsp; ↗</a></div>
-</div>
-<dialog id="consult" aria-labelledby="consult-title"><button type="button" class="round" aria-label="Close consultation">×</button><div class="hero-form" id="quote"><h2 id="consult-title">Let’s create your dream space.</h2><p>Share a few details to get started with a free design consultation.</p>
+<div class="hero-form" id="quote"><h2 id="consult-title">Let’s create your dream space.</h2><p>Share a few details to get started with a free design consultation.</p>
 <form id="consult-form">
 <div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Enter your name" autocomplete="name"></div>
 <div class="field"><label for="phone">Mobile number</label><div class="phone-field"><span>+91</span><input id="phone" name="phone" type="tel" required pattern="[0-9]{10}" maxlength="10" inputmode="numeric" placeholder="Enter phone number" autocomplete="tel-national"></div></div>
@@ -128,7 +132,14 @@ html{scroll-padding-top:24px}
 <label class="consent"><input type="checkbox" name="whatsapp"> I would like to receive updates on WhatsApp.</label>
 <button class="button" type="submit">Get my free consultation <span>↗</span></button>
 <p class="tiny">Your details will only be used to respond to your enquiry.</p><div id="form-status" class="status" role="status"></div>
-</form></div></dialog>
+</form></div>
+<div class="room-controls"><span id="room-name" aria-live="polite">Full home interiors</span><button aria-label="Previous interior">←</button><button aria-label="Next interior">→</button></div>
+</div>
+<div class="intro"><h1>Beautiful spaces.<em>Made for you.</em></h1>
+<p>Personalised interiors and bespoke furniture, thoughtfully designed around your space, style and budget.</p>
+<a href="#projects" class="work-link">Explore our work &nbsp; ↗</a></div>
+</div>
+
 <div class="promise wrap">
 <div class="promise-item"><span class="mark">✓</span><div><strong>Personalised Designs</strong><small>Made around your lifestyle</small></div></div>
 <div class="promise-item"><span class="mark">✓</span><div><strong>Quality Materials</strong><small>Attention to every detail</small></div></div>
@@ -173,7 +184,7 @@ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classLi
 const track=document.querySelector('#service-track');
 document.querySelector('#service-prev').addEventListener('click',()=>track.scrollBy({left:-track.children[0].offsetWidth-20,behavior:'smooth'}));
 document.querySelector('#service-next').addEventListener('click',()=>track.scrollBy({left:track.children[0].offsetWidth+20,behavior:'smooth'}));
-document.querySelectorAll('.service-select').forEach(b=>b.addEventListener('click',()=>{document.querySelector('#interest').value=b.dataset.interest;openConsult();document.querySelector('#name').focus({preventScroll:true});}));
+document.querySelectorAll('.service-select').forEach(b=>b.addEventListener('click',()=>{document.querySelector('#interest').value=b.dataset.interest;focusQuote();}));
 const form=document.querySelector('#consult-form');
 form.addEventListener('submit',e=>{e.preventDefault();let status=document.querySelector('#form-status');status.textContent='Thank you! This is a design preview. No enquiry has been sent.';status.classList.add('visible');});
 const projects=document.querySelector('#project-grid'),items=[...projects.querySelectorAll('.project')],more=document.querySelector('#show-all');let expanded=false;
@@ -183,11 +194,11 @@ more.addEventListener('click',()=>{expanded=!expanded;filterProjects('All');});
 const lightbox=document.querySelector('#lightbox');items.forEach(p=>p.addEventListener('click',()=>{let pimg=p.querySelector('img'),target=document.querySelector('#lightbox-img');target.src=pimg.src;target.alt=pimg.alt;document.querySelector('#lightbox-title').textContent=p.dataset.name;lightbox.showModal();}));
 document.querySelector('#lightbox-close').addEventListener('click',()=>lightbox.close());lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close();});
 
-const consultation=document.querySelector('#consult');
-function openConsult(){if(!consultation.open)consultation.showModal()}
-document.querySelectorAll('a[href="#quote"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openConsult()}));
-consultation.querySelector('button.round').onclick=()=>consultation.close();
-consultation.addEventListener('click',e=>{if(e.target===consultation)consultation.close()});
+function focusQuote(){
+ document.querySelector('#quote').scrollIntoView({block:'center'});
+ document.querySelector('#name').focus({preventScroll:true});
+}
+document.querySelectorAll('a[href="#quote"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if(nav.classList.contains('open'))navToggle.click();focusQuote()}));
 const rooms=[...document.querySelectorAll('.service>img')];let currentRoom=0;
 document.querySelectorAll('.room-controls button').forEach((btn,i)=>btn.onclick=()=>{
  currentRoom=(currentRoom+(i?1:-1)+rooms.length)%rooms.length;
