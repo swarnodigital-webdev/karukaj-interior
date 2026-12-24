@@ -49,17 +49,78 @@ dialog{border:0;background:transparent;padding:0;max-width:96vw;max-height:94vh;
 .promise{grid-template-columns:1fr 1fr;padding:18px 0;row-gap:20px}.promise-item{padding:0 11px;gap:8px}.promise-item:nth-child(2){border:0}.promise-item:nth-child(3){padding-left:0}.promise-item strong{font-size:13px}.promise-item .mark{width:31px;height:31px;font-size:17px}.rowhead{align-items:start;gap:16px;margin-bottom:24px}.rowhead .sub{font-size:15px}.services-controls{align-self:end}.services{grid-auto-columns:80%;gap:13px}.service-caption{padding:18px;min-height:122px}.service-caption h3{font-size:23px}.services-section .rowhead>.link{align-self:end}.filter-row{gap:18px}.filter{font-size:13px}.projects{grid-template-columns:1fr 1fr;grid-template-rows:320px 210px 210px;gap:10px}.project:nth-child(1){grid-column:span 2;grid-row:auto}.project-caption{bottom:13px;left:13px;right:12px}.project-caption strong{font-size:18px}.project-icon{width:28px;height:28px;font-size:16px;right:8px;top:8px}.projects.filtered{grid-template-columns:1fr 1fr;grid-auto-rows:245px;grid-template-rows:none}.projects.filtered .project:nth-child(1){grid-column:auto}.portfolio-bottom{align-items:start}.portfolio-bottom p{font-size:13px}.about{grid-template-columns:1fr;gap:27px}.about-visual{min-height:300px;gap:9px;padding-bottom:15px}.about-visual .photo1{height:300px}.about-visual .photo2{height:240px}.about p{font-size:15px}.checklist{gap:10px}.checklist li{font-size:13px}.estimate .rowhead{display:block}.estimate-grid{grid-template-columns:1fr;gap:13px}.estimate-card{min-height:164px;padding:22px}.estimate-card h3{font-size:25px}.estimate-card p{font-size:14px}.process-head{text-align:left;margin:0 0 28px}.process-head .eyebrow{justify-content:start}.steps{grid-template-columns:1fr;gap:20px}.steps:before{left:23px;right:auto;top:20px;bottom:20px;height:auto;width:1px}.step{text-align:left;display:grid;grid-template-columns:48px 1fr;gap:14px}.step-number{margin:0}.step h3{font-size:23px}.step p{margin-top:4px}.steps-cta{text-align:left;margin-top:28px}.faq-grid{grid-template-columns:1fr;gap:16px}.faq-intro p{margin:12px 0 16px}.faq-list summary{padding:17px 32px 17px 0}.faq-list summary:after{top:12px}.contact{padding:50px 0}.contact-panel{grid-template-columns:1fr}.contact-copy{padding:28px 23px}.contact-copy h2{font-size:33px}.contact-photo{min-height:230px;max-height:260px}.footer-columns{grid-template-columns:1fr 1fr;gap:26px 18px}.footer-columns>div:first-child,.footer-columns>div:last-child{grid-column:span 2}.copyright{flex-direction:column;gap:6px}.wa{right:11px;bottom:13px;width:50px;height:50px}}
 @media(max-width:400px){.nav .button{gap:4px;padding:10px}.brand img{width:112px}.hero-form{padding:22px 16px}.hero-copy{padding-top:60px}.services{grid-auto-columns:90%}.projects{grid-template-rows:280px 190px 190px}.projects.filtered{grid-auto-rows:210px}.rowhead{gap:10px}.round{width:34px;height:34px;flex-basis:34px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Karukaj photographic masthead */
+html{scroll-padding-top:24px}
+.hero{background:white;padding:clamp(10px,1.4vw,26px);padding-bottom:0}
+.showcase{--r:clamp(20px,2.3vw,42px);position:relative;isolation:isolate}
+.room{position:relative;border-radius:var(--r);overflow:hidden;height:clamp(480px,66svh,850px);background:#312a23}
+.room img{height:100%;object-fit:cover;object-position:50% 54%}
+.room:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#18130955,transparent 32%,transparent 64%,#18120bbd)}
+.header{position:absolute;inset:0 0 auto;z-index:3;border:0;background:none}
+.nav{display:flex;gap:14px;height:auto;padding:18px 0 0 20px;justify-content:flex-start;align-items:center}
+.brand{background:white;padding:6px 14px;border-radius:40px;flex:none}
+.brand img{width:133px;height:48px}
+.nav nav{background:white;padding:5px;border-radius:50px;gap:0;font-weight:400}
+.nav nav a{padding:11px clamp(11px,1.2vw,23px);border-radius:40px;white-space:nowrap}
+.nav nav a:first-child,.nav nav a:hover{background:#20231f;color:white}
+.menu-phone{display:none}.call{margin-left:auto;color:white;font-weight:700;font-size:15px;text-shadow:0 1px 6px #000;white-space:nowrap}
+.corner{align-self:flex-start;position:relative;margin-top:-18px;background:white;padding:0 0 12px 12px;border-bottom-left-radius:var(--r)}
+.corner .button,.work-link{background:#20231f;color:white;border-radius:50px;display:inline-flex;align-items:center;justify-content:center;font:700 15px Body,sans-serif;padding:0 24px;height:56px;gap:20px;white-space:nowrap}
+.corner .button span{color:#99e67a;font-size:22px}
+.corner .button:hover,.work-link:hover{background:var(--deep);transform:none}
+.corner:before,.corner:after,.intro h1:before,.intro h1:after{content:"";position:absolute;width:var(--r);height:var(--r);pointer-events:none}
+.corner:before,.corner:after{background:radial-gradient(circle at 0 100%,transparent calc(var(--r) - .5px),white var(--r))}
+.corner:before{right:100%;top:0}.corner:after{top:100%;right:0}
+.room-controls{position:absolute;z-index:1;bottom:28px;right:32px;display:flex;align-items:center;color:white;gap:9px}
+.room-controls span{font-size:16px;margin-right:12px}
+.room-controls button{display:grid;place-items:center;border-radius:50%;height:46px;width:46px;background:white;color:#1f241f;font-size:23px}
+.room-controls button:hover{background:#b7efa9}
+.intro{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:4vw;padding:0 2vw 26px 0}
+.intro h1{align-self:start;position:relative;margin-top:-1.32em;background:white;padding:.32em .58em 0 .18em;border-top-right-radius:var(--r);font:700 clamp(45px,4.7vw,88px)/1.04 Body,sans-serif;letter-spacing:-.063em}
+.intro h1 em{display:block;font:italic 400 .98em/1.12 Editorial,Georgia,serif;letter-spacing:-.045em;color:#167447}
+.intro h1:before,.intro h1:after{background:radial-gradient(circle at 100% 0,transparent calc(var(--r) - .5px),white var(--r))}
+.intro h1:before{bottom:100%;left:0}.intro h1:after{left:100%;top:1.32em;transform:translateY(-100%)}
+.intro p{max-width:530px;margin-top:24px;font-size:clamp(15px,1.2vw,20px);color:#43483e}
+.work-link{margin-top:24px;background:var(--grad);color:#181e19}.work-link:hover{color:white}
+#consult{width:min(440px,92vw);max-height:92svh;overflow:auto;border-radius:12px}
+#consult .hero-form{display:block;max-width:none}
+#consult .round{border:0;font-size:25px}
+#consult h2{padding-right:24px}
+@media(max-width:1150px){.call{display:none}.corner{margin-left:auto}.nav{gap:8px}.nav nav a{padding:10px}.intro{gap:2vw}}
+@media(max-width:960px){
+.nav{padding:12px 0 0 12px}.corner{margin-top:-12px;padding:0 0 9px 9px}
+.nav nav{display:none;align-items:stretch;position:absolute;inset:76px auto auto 12px;min-width:215px;border-radius:18px;box-shadow:0 10px 30px #0003;padding:9px}
+.nav nav.open,.menu-phone{display:flex}.nav nav a{padding:10px 16px}
+.mobile-toggle{display:block;background:white;width:48px;height:48px;border-radius:50%;margin:0;font-size:22px}
+.brand img{width:108px;height:38px}.corner .button{height:46px;min-height:0;font-size:14px;padding:0 16px;gap:10px}
+.intro{grid-template-columns:auto 1fr;padding:0 0 22px;row-gap:12px}.intro p{grid-column:2;grid-row:1/3}.work-link{justify-self:start;margin:0 0 0 8px;height:45px}
+}
+@media(max-width:700px){
+.room{height:clamp(394px,58svh,550px)}.room img{object-position:53% center}
+.nav{padding:10px 0 0 9px;gap:6px}.corner{margin-top:-10px;padding:0 0 7px 7px}
+.brand{padding:5px 9px}.brand img{width:90px;height:32px}
+.mobile-toggle{width:39px;height:39px;font-size:19px}.corner .button{height:40px;padding:0 12px;font-size:12px;gap:6px}.corner .button span{font-size:16px}
+.room-controls{bottom:calc(6.6vw + 51px);right:15px;gap:6px}.room-controls button{width:36px;height:36px;font-size:19px}.room-controls span{font-size:14px;margin-right:6px}
+.intro{display:flex;align-items:start;flex-direction:column;gap:16px}.intro h1{font-size:clamp(29px,8.7vw,52px);padding-left:8px}.intro p{margin:0 8px}.work-link{font-size:14px;padding:0 18px}
+}
+@media(max-width:360px){.corner .button span{display:none}.brand img{width:78px}.nav{gap:4px}}
+@media(min-width:961px) and (max-width:1150px){.nav nav a{padding:9px 7px}.nav nav{font-size:13px}}
 </style>
 </head><body>
-<div class="topline"><div class="wrap"><span>Interior design & custom furniture in West Bengal</span><a href="tel:+919874070407">Talk to us: +91 98740 70407</a></div></div>
-<header class="header"><div class="wrap nav"><a href="#home" class="brand" aria-label="Karukaj Interior home"><img src="assets/logo.webp" alt="Karukaj — Best in Quality"></a><button class="mobile-toggle" aria-expanded="false" aria-label="Open menu">☰</button><nav aria-label="Main navigation"><a href="#services">Our Services</a><a href="#projects">Our Work</a><a href="#about">About Us</a><a href="#process">How It Works</a><a href="#contact">Contact</a></nav><a class="button" href="#quote">Get a Free Quote <span>↗</span></a></div></header>
 <main id="home">
 <section class="hero" aria-label="Homepage introduction">
-<div class="hero-grid">
-<div class="hero-photo"><img src="assets/Full-Home-Interior.webp" alt="Warm, contemporary living room and dining interior from the Karukaj website">
-<div class="hero-copy"><h1>Beautiful spaces.<em>Made for you.</em></h1><p>Personalised interiors and bespoke furniture, thoughtfully designed around your space, style and budget.</p><a href="#projects" class="link">Explore our work &nbsp; ↗</a></div>
+<div class="showcase">
+<header class="header"><div class="nav"><a href="#home" class="brand" aria-label="Karukaj Interior home"><img src="assets/logo.webp" alt="Karukaj — Best in Quality"></a><button class="mobile-toggle" aria-expanded="false" aria-label="Open menu">☰</button><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#services">Our Services</a><a href="#projects">Our Work</a><a href="#about">About Us</a><a href="#process">How It Works</a><a href="#contact">Contact</a><a class="menu-phone" href="tel:+919874070407">+91 98740 70407</a></nav><a class="call" href="tel:+919874070407">+91 98740 70407</a><div class="corner"><a class="button" href="#quote">Get a Free Quote <span>↗</span></a></div></div></header>
+
+<div class="room"><img id="room-image" src="assets/Full-Home-Interior.webp" alt="Full home interiors" fetchpriority="high">
+<div class="room-controls"><span id="room-name" aria-live="polite">Full home interiors</span><button aria-label="Previous interior">←</button><button aria-label="Next interior">→</button></div>
 </div>
-<div class="hero-form" id="quote"><h2>Let’s create your dream space.</h2><p>Share a few details to get started with a free design consultation.</p>
+<div class="intro"><h1>Beautiful spaces.<em>Made for you.</em></h1>
+<p>Personalised interiors and bespoke furniture, thoughtfully designed around your space, style and budget.</p>
+<a href="#projects" class="work-link">Explore our work &nbsp; ↗</a></div>
+</div>
+<dialog id="consult" aria-labelledby="consult-title"><button type="button" class="round" aria-label="Close consultation">×</button><div class="hero-form" id="quote"><h2 id="consult-title">Let’s create your dream space.</h2><p>Share a few details to get started with a free design consultation.</p>
 <form id="consult-form">
 <div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Enter your name" autocomplete="name"></div>
 <div class="field"><label for="phone">Mobile number</label><div class="phone-field"><span>+91</span><input id="phone" name="phone" type="tel" required pattern="[0-9]{10}" maxlength="10" inputmode="numeric" placeholder="Enter phone number" autocomplete="tel-national"></div></div>
@@ -67,7 +128,7 @@ dialog{border:0;background:transparent;padding:0;max-width:96vw;max-height:94vh;
 <label class="consent"><input type="checkbox" name="whatsapp"> I would like to receive updates on WhatsApp.</label>
 <button class="button" type="submit">Get my free consultation <span>↗</span></button>
 <p class="tiny">Your details will only be used to respond to your enquiry.</p><div id="form-status" class="status" role="status"></div>
-</form></div></div>
+</form></div></dialog>
 <div class="promise wrap">
 <div class="promise-item"><span class="mark">✓</span><div><strong>Personalised Designs</strong><small>Made around your lifestyle</small></div></div>
 <div class="promise-item"><span class="mark">✓</span><div><strong>Quality Materials</strong><small>Attention to every detail</small></div></div>
@@ -112,7 +173,7 @@ nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classLi
 const track=document.querySelector('#service-track');
 document.querySelector('#service-prev').addEventListener('click',()=>track.scrollBy({left:-track.children[0].offsetWidth-20,behavior:'smooth'}));
 document.querySelector('#service-next').addEventListener('click',()=>track.scrollBy({left:track.children[0].offsetWidth+20,behavior:'smooth'}));
-document.querySelectorAll('.service-select').forEach(b=>b.addEventListener('click',()=>{document.querySelector('#interest').value=b.dataset.interest;document.querySelector('#quote').scrollIntoView({behavior:'smooth',block:'center'});document.querySelector('#name').focus({preventScroll:true});}));
+document.querySelectorAll('.service-select').forEach(b=>b.addEventListener('click',()=>{document.querySelector('#interest').value=b.dataset.interest;openConsult();document.querySelector('#name').focus({preventScroll:true});}));
 const form=document.querySelector('#consult-form');
 form.addEventListener('submit',e=>{e.preventDefault();let status=document.querySelector('#form-status');status.textContent='Thank you! This is a design preview. No enquiry has been sent.';status.classList.add('visible');});
 const projects=document.querySelector('#project-grid'),items=[...projects.querySelectorAll('.project')],more=document.querySelector('#show-all');let expanded=false;
@@ -121,5 +182,17 @@ document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{
 more.addEventListener('click',()=>{expanded=!expanded;filterProjects('All');});
 const lightbox=document.querySelector('#lightbox');items.forEach(p=>p.addEventListener('click',()=>{let pimg=p.querySelector('img'),target=document.querySelector('#lightbox-img');target.src=pimg.src;target.alt=pimg.alt;document.querySelector('#lightbox-title').textContent=p.dataset.name;lightbox.showModal();}));
 document.querySelector('#lightbox-close').addEventListener('click',()=>lightbox.close());lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close();});
+
+const consultation=document.querySelector('#consult');
+function openConsult(){if(!consultation.open)consultation.showModal()}
+document.querySelectorAll('a[href="#quote"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openConsult()}));
+consultation.querySelector('button.round').onclick=()=>consultation.close();
+consultation.addEventListener('click',e=>{if(e.target===consultation)consultation.close()});
+const rooms=[...document.querySelectorAll('.service>img')];let currentRoom=0;
+document.querySelectorAll('.room-controls button').forEach((btn,i)=>btn.onclick=()=>{
+ currentRoom=(currentRoom+(i?1:-1)+rooms.length)%rooms.length;
+ const source=rooms[currentRoom],photo=document.querySelector('#room-image');
+ photo.src=source.src;photo.alt=source.alt;document.querySelector('#room-name').textContent=source.alt;
+});
 </script>
 </body></html>
